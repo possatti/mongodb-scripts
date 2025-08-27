@@ -17,7 +17,7 @@ mongosh --nodb
 ### Find Redundant Indexes
 ```javascript
 load("hunt-redundant-indexes.js");
-huntRedundantIndexesFromFile("<getMongoData output>");
+huntRedundantIndexesFromFile("<getMongoData output file>");
 ```
 If you are using legacy mongo shell, load the json file by yourself, then call:
 ```javascript
@@ -27,7 +27,7 @@ huntRedundantIndexes(json)
 ### Find Low Utilization Indexes
 ```javascript
 load("hunt-low-uitil-indexes.js");
-huntLowUtilIndexesFromFile("<getMongoData output>");
+huntLowUtilIndexesFromFile("<getMongoData output file>");
 ```
 If you are using legacy mongo shell, load the json file by yourself, then call:
 ```javascript
