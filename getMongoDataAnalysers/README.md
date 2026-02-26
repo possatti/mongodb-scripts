@@ -26,7 +26,7 @@ huntRedundantIndexes(json)
 
 ### Find Low Utilization Indexes
 ```javascript
-load("hunt-low-uitil-indexes.js");
+load("hunt-low-util-indexes.js");
 huntLowUtilIndexesFromFile("<getMongoData output file>");
 ```
 If you are using legacy mongo shell, load the json file by yourself, then call:
